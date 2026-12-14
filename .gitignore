@@ -1,0 +1,29 @@
+# --- Secrets and local configuration ---
+# Never commit credentials. Use .env.example as a template instead.
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# --- Local runtime data ---
+# Exports for the AI, imports from the AI, processed/failed files
+data/
+# Raw, non-anonymized emails (only anonymized samples go into src/test/resources)
+private/
+
+# --- Build output ---
+target/
+build/
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+
+# --- Operating system ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
