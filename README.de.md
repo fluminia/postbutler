@@ -76,9 +76,9 @@ Die Begründungen für zentrale Entscheidungen werden als Architecture Decision 
 
 Entwickelt in einwöchigen Iterationen. Jeder Meilenstein wird als Release getaggt.
 
-- [ ] **v0.1 – Mails lesen:** IMAP-Abruf, Parser für eine Quelle, Tests mit GreenMail und anonymisierten Beispiel-Mails
+- [ ] **v0.1 – MVP: Mails lesen und exportieren:** IMAP-Abruf, Parser für eine Quelle, einfacher JSON-Export der neuen Treffer (ohne Datenbank), Tests mit GreenMail und anonymisierten Beispiel-Mails
 - [ ] **v0.2 – Speichern:** PostgreSQL via Docker Compose, Flyway-Migrationen, JPA, CI mit GitHub Actions
-- [ ] **v0.3 – Austausch mit der KI:** JSON-Export, Import mit Schema-Validierung, Vorschau, Transaktion und Import-Protokoll
+- [ ] **v0.3 – Austausch mit der KI:** JSON-Export inklusive Stellenpool, Import mit Schema-Validierung, Vorschau, Transaktion und Import-Protokoll
 - [ ] **v0.4 – Übersicht:** Angular-Oberfläche mit allen aktuellen Stellen und Links zur Ausschreibung
 
 **Ausblick:** weitere Quellen (z. B. Suchaufträge bei Kleinanzeigen, Anfragen bei mobile.de), Anbindung an KI-Agenten über das Model Context Protocol (MCP), Demo-Instanz in der Cloud.
@@ -86,7 +86,7 @@ Entwickelt in einwöchigen Iterationen. Jeder Meilenstein wird als Release getag
 ## Dokumentation
 
 - Architektur nach [arc42](https://arc42.org): `docs/architecture/` *(folgt)*
-- Architekturentscheidungen: `docs/adr/` *(folgt)*
+- Architekturentscheidungen: [`docs/adr/`](docs/adr/) (auf Englisch)
 
 ## Installation und Start
 
@@ -98,4 +98,4 @@ Siehe [LICENSE](LICENSE).
 
 ## Autorin
 
-Dagmar Hengesbach – Softwareentwicklerin mit langjähriger Erfahrung in der Entwicklung datenbankgestützter Fachanwendungen, sowohl on-premise als auch als SaaS. Aktueller Schwerpunkt: Java, Spring Boot und PostgreSQL.
+Elvira Bundtschuh – Softwareentwicklerin mit langjähriger Erfahrung in der Entwicklung datenbankgestützter Fachanwendungen, sowohl on-premise als auch als SaaS. Aktueller Schwerpunkt: Java, Spring Boot und PostgreSQL.

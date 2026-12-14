@@ -76,9 +76,9 @@ The rationale for key decisions is recorded as Architecture Decision Records (AD
 
 Developed in one-week iterations. Each milestone is tagged as a release.
 
-- [ ] **v0.1 – Read mails:** IMAP retrieval, parser for one source, tests with GreenMail and anonymized sample emails
+- [ ] **v0.1 – MVP: read mails and export:** IMAP retrieval, parser for one source, simple JSON export of new hits (without database), tests with GreenMail and anonymized sample emails
 - [ ] **v0.2 – Persist:** PostgreSQL via Docker Compose, Flyway migrations, JPA, CI with GitHub Actions
-- [ ] **v0.3 – Exchange with the AI:** JSON export, import with schema validation, preview, transaction and import log
+- [ ] **v0.3 – Exchange with the AI:** JSON export including the job pool, import with schema validation, preview, transaction and import log
 - [ ] **v0.4 – Overview:** Angular UI listing all current jobs with links to the postings
 
 **Outlook:** additional sources (e.g. saved searches on Kleinanzeigen, inquiries on mobile.de), integration with AI agents via the Model Context Protocol (MCP), demo instance in the cloud.
@@ -86,7 +86,7 @@ Developed in one-week iterations. Each milestone is tagged as a release.
 ## Documentation
 
 - Architecture based on [arc42](https://arc42.org): `docs/architecture/` *(coming soon)*
-- Architecture decisions: `docs/adr/` *(coming soon)*
+- Architecture decisions: [`docs/adr/`](docs/adr/)
 
 ## Getting started
 
@@ -98,4 +98,4 @@ See [LICENSE](LICENSE).
 
 ## Author
 
-Dagmar Hengesbach – software developer with many years of experience building database-driven business applications, both on-premises and as SaaS. Current focus: Java, Spring Boot and PostgreSQL.
+Elvira Bundtschuh – software developer with many years of experience building database-driven business applications, both on-premises and as SaaS. Current focus: Java, Spring Boot and PostgreSQL.
