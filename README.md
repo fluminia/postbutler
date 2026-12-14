@@ -98,4 +98,4 @@ See [LICENSE](LICENSE).
 
 ## Author
 
-Elvira Bundtschuh – software developer with many years of experience building database-driven business applications, both on-premises and as SaaS. Current focus: Java, Spring Boot and PostgreSQL.
+Dagmar Hengesbach – software developer with many years of experience building database-driven business applications, both on-premises and as SaaS. Current focus: Java, Spring Boot and PostgreSQL.
