@@ -1,5 +1,7 @@
 # 8. Treat AI output as untrusted data
 
+**English** | [Deutsch](0008-treat-ai-output-as-untrusted-data.de.md)
+
 - **Status:** Accepted
 - **Date:** 2026-12-14
 

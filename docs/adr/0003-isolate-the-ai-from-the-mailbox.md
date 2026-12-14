@@ -1,5 +1,7 @@
 # 3. Isolate the AI from the mailbox
 
+**English** | [Deutsch](0003-isolate-the-ai-from-the-mailbox.de.md)
+
 - **Status:** Accepted
 - **Date:** 2026-12-14
 

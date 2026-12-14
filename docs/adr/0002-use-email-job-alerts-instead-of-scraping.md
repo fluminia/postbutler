@@ -1,5 +1,7 @@
 # 2. Use email job alerts instead of scraping
 
+**English** | [Deutsch](0002-use-email-job-alerts-instead-of-scraping.de.md)
+
 - **Status:** Accepted
 - **Date:** 2026-12-14
 

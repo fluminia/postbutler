@@ -1,5 +1,7 @@
 # 5. Do not persist AI assessments
 
+**English** | [Deutsch](0005-do-not-persist-ai-assessments.de.md)
+
 - **Status:** Accepted
 - **Date:** 2026-12-14
 

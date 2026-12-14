@@ -1,5 +1,7 @@
 # 4. Trigger processing manually
 
+**English** | [Deutsch](0004-trigger-processing-manually.de.md)
+
 - **Status:** Accepted
 - **Date:** 2026-12-14
 

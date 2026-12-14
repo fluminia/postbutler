@@ -1,5 +1,7 @@
 # 7. Use a change log instead of full history
 
+**English** | [Deutsch](0007-use-a-change-log-instead-of-full-history.de.md)
+
 - **Status:** Accepted
 - **Date:** 2026-12-14
 

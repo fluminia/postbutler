@@ -1,5 +1,7 @@
 # 1. Record architecture decisions
 
+**English** | [Deutsch](0001-record-architecture-decisions.de.md)
+
 - **Status:** Accepted
 - **Date:** 2026-12-14
 

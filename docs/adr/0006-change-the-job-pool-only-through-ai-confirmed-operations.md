@@ -1,5 +1,7 @@
 # 6. Change the job pool only through AI-confirmed operations
 
+**English** | [Deutsch](0006-change-the-job-pool-only-through-ai-confirmed-operations.de.md)
+
 - **Status:** Accepted
 - **Date:** 2026-12-14
 
