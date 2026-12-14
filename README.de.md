@@ -86,7 +86,7 @@ Entwickelt in einwöchigen Iterationen. Jeder Meilenstein wird als Release getag
 ## Dokumentation
 
 - Architektur nach [arc42](https://arc42.org): `docs/architecture/` *(folgt)*
-- Architekturentscheidungen: [`docs/adr/`](docs/adr/) (docs/adr/README.de.md)
+- Architekturentscheidungen: [docs/adr/](docs/adr/README.de.md)
 
 ## Installation und Start
 
