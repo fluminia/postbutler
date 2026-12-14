@@ -98,4 +98,4 @@ Siehe [LICENSE](LICENSE).
 
 ## Autorin
 
-Elvira Bundtschuh – Softwareentwicklerin mit langjähriger Erfahrung in der Entwicklung datenbankgestützter Fachanwendungen, sowohl on-premise als auch als SaaS. Aktueller Schwerpunkt: Java, Spring Boot und PostgreSQL.
+Dagmar Hengesbach – Softwareentwicklerin mit langjähriger Erfahrung in der Entwicklung datenbankgestützter Fachanwendungen, sowohl on-premise als auch als SaaS. Aktueller Schwerpunkt: Java, Spring Boot und PostgreSQL.
