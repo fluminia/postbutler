@@ -4,7 +4,7 @@
 
 > Fetches notification emails, turns their content into structured data and keeps the results up to date in a database – on demand, and without giving an AI access to the mailbox.
 
-**Status:** 🚧 Work in progress – currently in the concept phase (see [Roadmap](#roadmap))
+**Status:** 🚧 Work in progress – v0.1 in development (see [Roadmap](#roadmap))
 
 ---
 
@@ -62,7 +62,7 @@ The rationale for key decisions is recorded as Architecture Decision Records (AD
 
 | Area | Technology |
 |---|---|
-| Backend | Java 21, Spring Boot 3 |
+| Backend | Java 21, Spring Boot 4 |
 | Mail retrieval | Jakarta Mail (IMAP) |
 | HTML processing | jsoup |
 | Persistence | PostgreSQL, Spring Data JPA / Hibernate, Flyway |

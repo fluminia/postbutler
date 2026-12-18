@@ -4,7 +4,7 @@
 
 > Holt Benachrichtigungs-Mails ab, bereitet ihren Inhalt strukturiert auf und hält die Ergebnisse in einer Datenbank aktuell – auf Knopfdruck und ohne dass eine KI Zugriff auf das Postfach bekommt.
 
-**Status:** 🚧 In Arbeit – aktuell in der Konzeptphase (siehe [Roadmap](#roadmap))
+**Status:** 🚧 In Arbeit – v0.1 in Entwicklung (siehe [Roadmap](#roadmap))
 
 ---
 
@@ -62,7 +62,7 @@ Die Begründungen für zentrale Entscheidungen werden als Architecture Decision 
 
 | Bereich | Technologie |
 |---|---|
-| Backend | Java 21, Spring Boot 3 |
+| Backend | Java 21, Spring Boot 4 |
 | Mail-Abruf | Jakarta Mail (IMAP) |
 | HTML-Verarbeitung | jsoup |
 | Persistenz | PostgreSQL, Spring Data JPA / Hibernate, Flyway |
