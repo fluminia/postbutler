@@ -88,6 +88,19 @@ Entwickelt in einwöchigen Iterationen. Jeder Meilenstein wird als Release getag
 - Architektur nach [arc42](https://arc42.org): `docs/architecture/` *(folgt)*
 - Architekturentscheidungen: [docs/adr/](docs/adr/README.de.md)
 
+## Konfiguration
+
+Postbutler liest die Postfach-Einstellungen ausschließlich aus Umgebungsvariablen, nie aus Dateien im Repository (siehe [ADR 0003](docs/adr/0003-isolate-the-ai-from-the-mailbox.de.md)). [`.env.example`](.env.example) listet alle Variablen auf.
+
+| Variable | Beschreibung | Standard |
+|---|---|---|
+| `POSTBUTLER_MAILBOX_HOST` | IMAP-Server des separaten Postfachs | – |
+| `POSTBUTLER_MAILBOX_PORT` | IMAP-Port (IMAPS) | 993 |
+| `POSTBUTLER_MAILBOX_USERNAME` | Benutzername des Postfachs | – |
+| `POSTBUTLER_MAILBOX_PASSWORD` | Passwort des Postfachs | – |
+
+Fehlt ein Pflichtwert, bricht die Anwendung beim Start mit einer Meldung ab, die die fehlende Variable nennt.
+
 ## Installation und Start
 
 Folgt mit Release v0.1.

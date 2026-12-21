@@ -88,6 +88,19 @@ Developed in one-week iterations. Each milestone is tagged as a release.
 - Architecture based on [arc42](https://arc42.org): `docs/architecture/` *(coming soon)*
 - Architecture decisions: [`docs/adr/`](docs/adr/)
 
+## Configuration
+
+Postbutler reads the mailbox settings exclusively from environment variables, never from files in the repository (see [ADR 0003](docs/adr/0003-isolate-the-ai-from-the-mailbox.md)). [`.env.example`](.env.example) lists all variables.
+
+| Variable | Description | Default |
+|---|---|---|
+| `POSTBUTLER_MAILBOX_HOST` | IMAP server of the dedicated mailbox | – |
+| `POSTBUTLER_MAILBOX_PORT` | IMAP port (IMAPS) | 993 |
+| `POSTBUTLER_MAILBOX_USERNAME` | Login name of the mailbox | – |
+| `POSTBUTLER_MAILBOX_PASSWORD` | Password of the mailbox | – |
+
+If a required value is missing, the application stops at startup with a message naming the missing variable.
+
 ## Getting started
 
 Coming with release v0.1.
