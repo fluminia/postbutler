@@ -1,0 +1,21 @@
+package io.github.fluminia.postbutler.mailbox;
+
+import jakarta.mail.MessagingException;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import java.util.List;
+
+@RestController
+public class MailboxController {
+    private final MailboxReader reader;
+
+    MailboxController(MailboxReader reader) {
+        this.reader = reader;
+    }
+
+    @GetMapping("/mailbox/subjects")
+    List<String> subjects() throws MessagingException {
+        return reader.readSubjects();
+    }
+}
