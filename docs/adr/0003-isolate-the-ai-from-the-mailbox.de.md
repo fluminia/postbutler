@@ -2,7 +2,7 @@
 
 [English](0003-isolate-the-ai-from-the-mailbox.md) | **Deutsch**
 
-- **Status:** Angenommen
+- **Status:** Angenommen, ergänzt durch [ADR 0009](0009-forward-all-mail-and-filter-on-the-server.de.md)
 - **Datum:** 14.12.2026
 
 ## Kontext
