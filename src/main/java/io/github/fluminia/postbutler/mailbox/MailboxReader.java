@@ -4,6 +4,7 @@ import jakarta.mail.*;
 import jakarta.mail.search.FromStringTerm;
 import org.springframework.stereotype.Service;
 
+import java.io.IOException;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.List;
@@ -17,7 +18,7 @@ public class MailboxReader {
         this.properties = properties;
     }
 
-    public List<AlertMail> readAlertMails(String from) throws MessagingException {
+    public List<AlertMail> readAlertMails(String from) throws MessagingException, IOException {
         Properties mailProperties = new Properties();
 
         mailProperties.put("mail.imaps.ssl.checkserveridentity", "true");
@@ -34,10 +35,25 @@ public class MailboxReader {
                 for (Message message : inbox.search(searchTerm)) {
                     String subject = message.getSubject();
                     Instant receivedDate = message.getReceivedDate().toInstant();
-                    alertMails.add(new AlertMail(subject, receivedDate));
+                    String html = extractHtml(message);
+
+                    alertMails.add(new AlertMail(subject, receivedDate, html));
                 }
                 return alertMails;
             }
         }
+    }
+
+    private String extractHtml(Message message) throws MessagingException, IOException {
+        if (message.getContent() instanceof Multipart multipart) {
+            int count = multipart.getCount();
+            for (int i = 0; i < count; i++) {
+                BodyPart bodyPart = multipart.getBodyPart(i);
+                if (bodyPart.isMimeType("text/html") && bodyPart.getContent() instanceof String html) {
+                    return html;
+                }
+            }
+        }
+        return null;
     }
 }
