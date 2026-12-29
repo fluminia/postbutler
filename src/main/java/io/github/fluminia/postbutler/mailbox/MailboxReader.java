@@ -4,6 +4,7 @@ import jakarta.mail.*;
 import jakarta.mail.search.FromStringTerm;
 import org.springframework.stereotype.Service;
 
+import java.time.Instant;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Properties;
@@ -16,9 +17,8 @@ public class MailboxReader {
         this.properties = properties;
     }
 
-    public List<String> readSubjects(String from) throws MessagingException {
+    public List<AlertMail> readAlertMails(String from) throws MessagingException {
         Properties mailProperties = new Properties();
-
 
         mailProperties.put("mail.imaps.ssl.checkserveridentity", "true");
 
@@ -28,12 +28,15 @@ public class MailboxReader {
             store.connect(properties.host(), properties.port(), properties.username(), properties.password());
             try (Folder inbox = store.getFolder("INBOX")) {
                 inbox.open(Folder.READ_ONLY);
-                List<String> subjects = new ArrayList<>();
+                List<AlertMail> alertMails = new ArrayList<>();
                 FromStringTerm searchTerm = new FromStringTerm(from);
+
                 for (Message message : inbox.search(searchTerm)) {
-                    subjects.add(message.getSubject());
+                    String subject = message.getSubject();
+                    Instant receivedDate = message.getReceivedDate().toInstant();
+                    alertMails.add(new AlertMail(subject, receivedDate));
                 }
-                return subjects;
+                return alertMails;
             }
         }
     }

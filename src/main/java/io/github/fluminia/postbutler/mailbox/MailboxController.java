@@ -15,8 +15,8 @@ public class MailboxController {
         this.reader = reader;
     }
 
-    @GetMapping("/mailbox/subjects")
-    List<String> subjects(@RequestParam String from) throws MessagingException {
-        return reader.readSubjects(from);
+    @GetMapping("/mailbox/alert-mails")
+    List<AlertMail> alertMails(@RequestParam String from) throws MessagingException {
+        return reader.readAlertMails(from);
     }
 }
