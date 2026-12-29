@@ -1,6 +1,7 @@
 package io.github.fluminia.postbutler.mailbox;
 
 import jakarta.mail.*;
+import jakarta.mail.search.FromStringTerm;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
@@ -15,9 +16,12 @@ public class MailboxReader {
         this.properties = properties;
     }
 
-    public List<String> readSubjects() throws MessagingException {
+    public List<String> readSubjects(String from) throws MessagingException {
         Properties mailProperties = new Properties();
+
+
         mailProperties.put("mail.imaps.ssl.checkserveridentity", "true");
+
         Session session = Session.getInstance(mailProperties);
 
         try (Store store = session.getStore("imaps")) {
@@ -25,7 +29,8 @@ public class MailboxReader {
             try (Folder inbox = store.getFolder("INBOX")) {
                 inbox.open(Folder.READ_ONLY);
                 List<String> subjects = new ArrayList<>();
-                for (Message message : inbox.getMessages()) {
+                FromStringTerm searchTerm = new FromStringTerm(from);
+                for (Message message : inbox.search(searchTerm)) {
                     subjects.add(message.getSubject());
                 }
                 return subjects;
