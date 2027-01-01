@@ -2,6 +2,7 @@ package io.github.fluminia.postbutler.parser;
 
 import org.junit.jupiter.api.Test;
 
+import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
@@ -13,6 +14,9 @@ public class XingAlertParserTest {
 
     private String loadHtml(String path) throws IOException {
         try (InputStream in = getClass().getResourceAsStream(path)) {
+            if (in == null) {
+                throw new FileNotFoundException("Test resource not found: " + path);
+            }
             return new String(in.readAllBytes(), StandardCharsets.UTF_8);
         }
     }
@@ -20,9 +24,7 @@ public class XingAlertParserTest {
     @Test
     void parsesAllJobsOfXingAlert() throws IOException {
         String html = loadHtml("/xing/alert-1.html");
-
         List<JobPosting> jobs = new XingAlertParser().parse(html);
-
         assertThat(jobs).hasSize(7);
     }
 
@@ -42,6 +44,5 @@ public class XingAlertParserTest {
         List<JobPosting> jobs = new XingAlertParser().parse(html);
         JobPosting first = jobs.getFirst();
         assertThat(first).isEqualTo(expected);
-
     }
 }
