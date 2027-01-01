@@ -12,6 +12,7 @@ public class XingAlertParser {
     List<JobPosting> parse(String html) {
 
         List<JobPosting> jobs = new ArrayList<>();
+
         Document document = Jsoup.parse(html);
         Elements blocks = document.select("table.mobileRightColumn");
 
@@ -20,25 +21,16 @@ public class XingAlertParser {
             String title = titleLink.text();
             String link = titleLink.attr("href");
 
-            Elements textCells = block.select("td.DarkmodeWhiteText");
-            String company = textCells.get(1).text();
-            String location = textCells.get(2).text();
+            List<String> details = new ArrayList<>();
 
-            String badge = block.select("td.DarkmodeTppPillStyle, td.DarkmodeDefaultPillStyle").text();
-
-            Elements greyPills = block.select("span.DarkmodeGreyPill");
-            String salary = "";
-            String employmentType = "";
-
-            for (Element pill : greyPills) {
-                String text = pill.text();
-                if (text.matches(".*\\d.*")) {
-                    salary = text;
-                } else {
-                    employmentType = text;
+            for (Element element : block.select("*")) {
+                String text = element.ownText();
+                if (!text.isEmpty() && element.closest("a") != titleLink) {
+                    details.add(text);
                 }
             }
-            jobs.add(new JobPosting(Source.XING,title, company, location, badge, employmentType, salary, link));
+
+            jobs.add(new JobPosting(Source.XING, title, link, details));
         }
         return jobs;
     }

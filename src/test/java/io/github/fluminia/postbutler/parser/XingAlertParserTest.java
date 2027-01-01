@@ -33,12 +33,15 @@ public class XingAlertParserTest {
         JobPosting expected = new JobPosting(
                 Source.XING,
                 "Senior Software Engineer (m/w/d)",
-                "GRIMME Landmaschinenfabrik SE & Co. KG",
-                "Damme",
-                "Dringend gesucht",
-                "Vollzeit",
-                "56.000 € - 74.000 €",
-                "https://www.xing.com/m/TOKEN");
+                "https://www.xing.com/m/TOKEN",
+                List.of("Dringend gesucht",
+                        "GRIMME Landmaschinenfabrik SE & Co. KG",
+                        "Damme",
+                        "bevorzugtes Tätigkeitsfeld",
+                        "Karriere-Stufe",
+                        "Vollzeit",
+                        "56.000 € - 74.000 €",
+                        "Einfach bewerben"));
 
         String html = loadHtml("/xing/alert-1.html");
         List<JobPosting> jobs = new XingAlertParser().parse(html);

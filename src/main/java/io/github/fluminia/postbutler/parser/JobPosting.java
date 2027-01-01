@@ -1,12 +1,10 @@
 package io.github.fluminia.postbutler.parser;
 
+import java.util.List;
+
 public record JobPosting(
         Source source,
         String title,
-        String company,
-        String location,
-        String badge,
-        String employmentType,
-        String salary,
-        String link) {
+        String link,
+        List<String> details) {
 }
