@@ -38,7 +38,7 @@ public class XingAlertParser {
                     employmentType = text;
                 }
             }
-            jobs.add(new JobPosting(title, company, location, badge, employmentType, salary, link));
+            jobs.add(new JobPosting(Source.XING,title, company, location, badge, employmentType, salary, link));
         }
         return jobs;
     }

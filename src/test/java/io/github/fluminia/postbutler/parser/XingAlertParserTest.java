@@ -29,6 +29,7 @@ public class XingAlertParserTest {
     @Test
     void extractsAllFieldsOfFirstJob() throws IOException {
         JobPosting expected = new JobPosting(
+                Source.XING,
                 "Senior Software Engineer (m/w/d)",
                 "GRIMME Landmaschinenfabrik SE & Co. KG",
                 "Damme",
