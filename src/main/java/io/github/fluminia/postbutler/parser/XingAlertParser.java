@@ -18,6 +18,9 @@ public class XingAlertParser {
 
         for (Element block : blocks) {
             Element titleLink = block.selectFirst("a.DarkmodePetrolLink");
+            if (titleLink == null) {
+                continue;
+            }
             String title = titleLink.text();
             String link = titleLink.attr("href");
 

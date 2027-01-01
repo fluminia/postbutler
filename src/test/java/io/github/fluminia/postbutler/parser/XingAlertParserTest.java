@@ -48,4 +48,15 @@ public class XingAlertParserTest {
         JobPosting first = jobs.getFirst();
         assertThat(first).isEqualTo(expected);
     }
+
+    @Test
+    void skipsBlockWithoutTitleLink() {
+        String html = """
+                <table class="mobileRightColumn">
+                  <tr><td>Kein Link</td></tr>
+                </table>
+                """;
+        List<JobPosting> jobs = new XingAlertParser().parse(html);
+        assertThat(jobs).isEmpty();
+    }
 }
