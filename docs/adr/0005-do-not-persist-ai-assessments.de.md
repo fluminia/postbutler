@@ -11,7 +11,7 @@ Der KI-Agent liefert zu jeder Stelle eine Bewertung und Priorisierung, z. B. Hin
 
 ## Entscheidung
 
-Bewertungen und Priorisierung der KI werden nicht gespeichert. Die Nutzerin liest sie nach jedem Upload direkt im KI-Chat. Die Datenbank enthält ausschließlich den Stellenpool: die aktuellen Stellen mit ihren Links und Änderungsnotizen.
+Bewertungen und Priorisierung der KI werden nicht gespeichert. Der Nutzer/die Nutzerin liest sie nach jedem Upload direkt im KI-Chat. Die Datenbank enthält ausschließlich den Stellenpool: die aktuellen Stellen mit ihren Links und Änderungsnotizen.
 
 ## Konsequenzen
 

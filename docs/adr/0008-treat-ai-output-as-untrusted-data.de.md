@@ -15,7 +15,7 @@ Von der KI gelieferte Dateien werden als nicht vertrauenswürdige Eingaben behan
 
 - Sie werden gegen ein JSON-Schema validiert.
 - Nur die definierten Operationen (`CREATE`, `UPDATE`, `EXPIRE`) werden akzeptiert; jede wird durch Postbutlers eigenen Code ausgeführt. KI-Ausgaben werden niemals als SQL, Code oder Befehl ausgeführt.
-- Die Nutzerin sieht vor dem Import eine Vorschau aller Änderungen und bestätigt sie.
+- Der Nutzer/die Nutzerin sieht vor dem Import eine Vorschau aller Änderungen und bestätigt sie.
 - Der Import läuft in einer einzigen Transaktion (alles oder nichts).
 - Jede importierte Datei wird mit ihrer Prüfsumme in einem Import-Protokoll vermerkt, sodass dieselbe Datei nicht zweimal importiert werden kann (Idempotenz).
 
