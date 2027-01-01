@@ -2,7 +2,7 @@
 
 [English](0006-change-the-job-pool-only-through-ai-confirmed-operations.md) | **Deutsch**
 
-- **Status:** Angenommen
+- **Status:** Angenommen, ergänzt durch [ADR 0010](0010-keep-personalized-job-links-away-from-the-ai.de.md)
 - **Datum:** 14.12.2026
 
 ## Kontext
