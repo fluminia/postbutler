@@ -4,11 +4,15 @@ import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;
 import org.jsoup.nodes.Element;
 import org.jsoup.select.Elements;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import java.util.ArrayList;
 import java.util.List;
 
 public class XingAlertParser {
+    private static final Logger log = LoggerFactory.getLogger(XingAlertParser.class);
+
     List<JobPosting> parse(String html) {
 
         List<JobPosting> jobs = new ArrayList<>();
@@ -19,6 +23,7 @@ public class XingAlertParser {
         for (Element block : blocks) {
             Element titleLink = block.selectFirst("a.DarkmodePetrolLink");
             if (titleLink == null) {
+                log.warn("Skipped a job block without title link");
                 continue;
             }
             String title = titleLink.text();
